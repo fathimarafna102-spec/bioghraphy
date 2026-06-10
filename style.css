@@ -1,0 +1,54 @@
+.box-1{
+    width: 600px;
+    height: 300px;
+    padding: 50px;
+    border: 10px solid yellow;
+    background: plum;
+    
+}
+
+.box-2{
+       width: 600px;
+       height: 300px;
+        padding: 50px;
+       border: 10px solid yellow
+         background plum;
+          box-sizing : border-box;
+    }
+
+
+
+    div{
+        background: pink;
+        width: 200px;
+        height: 200px;
+    }
+    span{
+        background: yellow;
+        width: 200px;
+        height: 200px;
+        display: inline;
+    }
+
+
+
+
+h1{
+    text-align: center;
+}
+
+.navbar ul{
+            list-style-type: style type none;
+             background-color: azure;
+             padding: 0px;
+             margin: 0px;
+}
+
+    .navbar a{
+               color: brown;
+               text-decoration: none;
+                padding: 15px;
+                 display: block;
+                 text-align: center;
+
+    }
